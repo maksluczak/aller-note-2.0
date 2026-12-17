@@ -1,17 +1,3 @@
-# Node modules
 node_modules/
-
-# Env files
 .env
-
-# Logs
-logs
-*.log
-npm-debug.log*
-
-# OS junk
 .DS_Store
-
-# Optional: exclude compiled files if using TS or Babel later
-dist/
-build/
