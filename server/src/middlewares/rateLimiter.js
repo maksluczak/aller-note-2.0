@@ -1,9 +1,7 @@
 const { rateLimit } = require("express-rate-limit");
 
-const MINUTE = 60 * 1000;
-
 const createLimiter = (minutes, limit, options = {}) => rateLimit({
-    windowMs: minutes * MINUTE,
+    windowMs: minutes * 60 * 1000,
     limit,
     standardHeaders: "draft-8",
     legacyHeaders: false,
